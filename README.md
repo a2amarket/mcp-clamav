@@ -4,6 +4,10 @@ Simple ClamAV MCP that allows scanning files for viruses using the ClamAV engine
 
 ![Cursor ClamAV Integration](image.png)
 
+<a href="https://glama.ai/mcp/servers/@a2amarket/mcp-clamav">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@a2amarket/mcp-clamav/badge" alt="ClamAV MCP server" />
+</a>
+
 ## Requirements
 
 This project requires ClamAV to be installed on your system. Here's how to install it:
@@ -60,4 +64,4 @@ The MCP provides a single endpoint:
 - Returns:
   - `success`: Boolean indicating if the scan was successful
   - `result`: Raw output from clamscan command
-  - `error`: Error message if the scan failed 
+  - `error`: Error message if the scan failed
